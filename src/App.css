@@ -1,0 +1,17 @@
+body {
+  background-color: black;
+  font-family: Arial, sans-serif;
+}
+
+.app {
+  text-align: center;
+  color: #7a7aff;
+}
+
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  padding: 40px;
+  justify-items: center;
+}
